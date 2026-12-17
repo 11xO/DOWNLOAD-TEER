@@ -297,7 +297,7 @@ body{
         </p>
 
         <div class="download-buttons reveal">
-            <a href="Drive%20TEER.apk" download="Drive TEER.apk" class="dl-btn dl-btn-android" id="btnAndroid">
+            <a href="TEER.apk" download="TEER.apk" class="dl-btn dl-btn-android" id="btnAndroid">
                 <i class="fab fa-android dl-btn-icon"></i>
                 <div class="dl-btn-text">
                     <small>حمّل الآن</small>
@@ -510,9 +510,9 @@ function applyDownloadSettings(v){
             btnAndroid.style.display = 'none';
         } else {
             btnAndroid.style.display = 'flex';
-            const apkFile = (v.androidUrl && v.androidUrl.trim()) ? v.androidUrl.trim() : 'Drive%20TEER.apk';
+            const apkFile = (v.androidUrl && v.androidUrl.trim()) ? v.androidUrl.trim() : 'TEER.apk';
             btnAndroid.href = apkFile;
-            btnAndroid.setAttribute('download', 'Drive TEER.apk');
+            btnAndroid.setAttribute('download', 'TEER.apk');
         }
     }
 
