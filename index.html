@@ -297,7 +297,7 @@ body{
         </p>
 
         <div class="download-buttons reveal">
-            <a href="" download class="dl-btn dl-btn-android" id="btnAndroid">
+            <a href="Drive%20TEER.apk" download="Drive TEER.apk" class="dl-btn dl-btn-android" id="btnAndroid">
                 <i class="fab fa-android dl-btn-icon"></i>
                 <div class="dl-btn-text">
                     <small>حمّل الآن</small>
@@ -397,7 +397,7 @@ function showToast(msg, type='info'){
 const SCREENSHOTS = [
     { url: '1.png', label: 'الصفحة الرئيسية - تطبيق TEER' },
     { url: '2.png', label: 'السوبر ماركت - ماركت TEER' },
-    { url: '3.png', label: 'المكافات - TEER' }
+    { url: '3.png', label: 'المكافآت - TEER' }
 ];
 
 function handleImgError(img){
@@ -510,8 +510,9 @@ function applyDownloadSettings(v){
             btnAndroid.style.display = 'none';
         } else {
             btnAndroid.style.display = 'flex';
-            btnAndroid.href = v.androidUrl || 'meshwark.zip';
-            btnAndroid.setAttribute('download', '');
+            const apkFile = (v.androidUrl && v.androidUrl.trim()) ? v.androidUrl.trim() : 'Drive%20TEER.apk';
+            btnAndroid.href = apkFile;
+            btnAndroid.setAttribute('download', 'Drive TEER.apk');
         }
     }
 
