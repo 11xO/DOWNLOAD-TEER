@@ -3,15 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-<!-- ✅ تم تغيير الاسم إلى TEER -->
-<title>تحميل TEER | تطبيق TEER - أسرع توصيل وماركت TEER - teer-تير - طير - توك توك تير - توك توك TEER</title>
-<meta name="description" content="تحميل تطبيق TEER الآن مجاناً. أسرع خدمة توصيل وماركت TEER في منطقتك للأندرويد. صفحة تحميل TEER، وحمّل TEER واستمتع بمكافآت ونقاط.">
-<meta name="keywords" content="TEER, تطبيق TEER, تحميل TEER, TEER اندرويد, توصيل, دليفري, ماركت TEER, صفحة تحميل TEER">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: blob:; script-src 'self' 'unsafe-inline' https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com data:; img-src 'self' https: data: blob:; connect-src 'self' https://*.firebaseio.com wss://*.firebaseio.com https://*.googleapis.com;">
+
+<title>تحميل TEER | أسرع توصيل وماركت للأندرويد والويب</title>
+<meta name="description" content="حمّل تطبيق TEER مباشرة للأندرويد أو افتحه فوراً على الويب والآيفون. أسرع توصيل وماركت TEER مع نقاط ومكافآت.">
+<meta name="keywords" content="TEER, تطبيق TEER, تحميل TEER APK, ماركت TEER, توصيل سريع">
 <meta name="author" content="TEER">
 
-<!-- ✅ تم تحديث الروابط للريبو الجديد DOWNLOAD-TEER -->
-<meta property="og:title" content="تحميل TEER | تطبيق TEER">
-<meta property="og:description" content="حمّل تطبيق TEER الآن مجاناً. أسرع خدمة توصيل وماركت TEER في منطقتك.">
+<meta property="og:title" content="تحميل TEER | أسرع توصيل وماركت">
+<meta property="og:description" content="تحميل مباشر لتطبيق TEER وماركت TEER في منطقتك.">
 <meta property="og:image" content="https://11xo.github.io/DOWNLOAD-TEER/logo.png">
 <meta property="og:url" content="https://11xo.github.io/DOWNLOAD-TEER/">
 <meta property="og:type" content="website">
@@ -22,474 +24,434 @@
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+
 <style>
 :root{
-    --primary:#8b5cf6;--primary-dark:#7c3aed;--secondary:#06b6d4;
-    --success:#10b981;--warning:#f59e0b;--danger:#ef4444;
-    --bg-deep:#090d16;--bg-card:rgba(20,27,45,.75);--glass-border:rgba(255,255,255,.08);
-    --text-main:#f1f5f9;--text-soft:#cbd5e1;--text-muted:#94a3b8;
+    --emerald:#10b981;
+    --cyan:#22d3ee;
+    --amber:#fbbf24;
+    --bg:#060b10;
+    --surface:rgba(13,24,33,.78);
+    --border:rgba(34,211,238,.18);
+    --text:#f8fafc;
+    --muted:#94a3b8;
 }
 *{box-sizing:border-box;margin:0;padding:0;font-family:'Cairo',sans-serif;-webkit-tap-highlight-color:transparent}
-html,body{height:100%;overflow-x:hidden}
+html{scroll-behavior:smooth}
 body{
-    background:radial-gradient(circle at 15% 15%,rgba(139,92,246,.15) 0,transparent 45%),
-               radial-gradient(circle at 85% 85%,rgba(6,182,212,.12) 0,transparent 45%),
-               #090d16;
-    color:var(--text-main);min-height:100vh;overflow-x:hidden;position:relative;
+    background:
+        radial-gradient(ellipse 70% 50% at 10% 10%, rgba(16,185,129,.18), transparent 60%),
+        radial-gradient(ellipse 65% 55% at 90% 85%, rgba(34,211,238,.16), transparent 60%),
+        var(--bg);
+    color:var(--text);
+    min-height:100vh;
+    overflow-x:hidden;
+    position:relative;
 }
 
-.bg-particles{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
-.particle{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(139,92,246,.6),transparent 70%);animation:floatParticle linear infinite}
-@keyframes floatParticle{
-    0%{transform:translateY(100vh) scale(0);opacity:0}
-    10%{opacity:1}
-    90%{opacity:1}
-    100%{transform:translateY(-100px) scale(1);opacity:0}
+.grid-bg{
+    position:fixed;inset:0;pointer-events:none;z-index:0;
+    background-image:
+        linear-gradient(to right, rgba(255,255,255,.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,.03) 1px, transparent 1px);
+    background-size:48px 48px;
+    mask-image:radial-gradient(circle at 50% 35%, black 20%, transparent 80%);
+    animation:gridDrift 18s linear infinite;
 }
+@keyframes gridDrift{to{background-position:48px 48px}}
 
-.main-container{position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:20px}
+.wrap{position:relative;z-index:1;max-width:1160px;margin:0 auto;padding:24px 18px}
+
+.topbar{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    padding:12px 18px;border-radius:20px;
+    background:var(--surface);border:1px solid var(--border);backdrop-filter:blur(14px);
+    margin-bottom:28px;
+}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;font-weight:900;font-size:1.15rem}
+.brand img{width:40px;height:40px;border-radius:12px;object-fit:contain;background:#fff;padding:2px}
+.shield-badge{
+    display:inline-flex;align-items:center;gap:7px;
+    padding:6px 12px;border-radius:999px;font-size:.8rem;font-weight:700;
+    background:rgba(16,185,129,.14);color:#6ee7b7;border:1px solid rgba(16,185,129,.35);
+}
 
 .hero{
-    min-height:85vh;display:flex;flex-direction:column;align-items:center;
-    justify-content:center;text-align:center;padding:30px 20px;position:relative;
+    display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:center;
+    padding:26px 0 56px;
 }
-
-.logo-wrap{
-    width:120px;height:120px;border-radius:32px;background:linear-gradient(135deg,#8b5cf6,#06b6d4);
-    display:flex;align-items:center;justify-content:center;margin-bottom:24px;
-    box-shadow:0 20px 60px rgba(139,92,246,.5);
-    animation:logoFloat 3s ease-in-out infinite;overflow:hidden;
-    padding:6px;
-}
-.logo-wrap img{width:100%;height:100%;object-fit:contain;border-radius:26px;background:#fff}
-@keyframes logoFloat{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-12px) rotate(2deg)}}
-
-.hero-title{
-    font-size:clamp(2.5rem,7vw,4.5rem);font-weight:900;line-height:1.1;
-    background:linear-gradient(90deg,#8b5cf6,#06b6d4,#8b5cf6);
-    background-size:200% auto;-webkit-background-clip:text;background-clip:text;
-    color:transparent;animation:shine 4s linear infinite;
+.pill{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:6px 14px;border-radius:999px;font-size:.85rem;font-weight:700;
+    background:rgba(34,211,238,.12);color:var(--cyan);border:1px solid rgba(34,211,238,.3);
     margin-bottom:16px;
 }
-@keyframes shine{to{background-position:200% center}}
-
-.hero-subtitle{
-    font-size:clamp(1rem,2.5vw,1.25rem);color:var(--text-soft);
-    max-width:600px;line-height:1.8;margin-bottom:40px;
-}
-
-.download-buttons{
-    display:flex;gap:16px;flex-wrap:wrap;justify-content:center;
-    margin-bottom:30px;
-}
-
-.dl-btn{
-    display:flex;align-items:center;gap:12px;padding:18px 32px;
-    border-radius:18px;text-decoration:none;color:#fff;font-weight:900;
-    font-size:1.05rem;transition:all .3s ease;position:relative;
-    overflow:hidden;border:none;cursor:pointer;font-family:'Cairo',sans-serif;
-    min-width:200px;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.3);
-}
-.dl-btn::before{
-    content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;
-    background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent);
-    transition:left .6s;
-}
-.dl-btn:hover::before{left:100%}
-.dl-btn:hover{transform:translateY(-6px) scale(1.03)}
-
-.dl-btn-android{background:linear-gradient(135deg,#10b981,#059669)}
-.dl-btn-android:hover{box-shadow:0 20px 40px rgba(16,185,129,.4)}
-.dl-btn-open{background:linear-gradient(135deg,#8b5cf6,#7c3aed)}
-.dl-btn-open:hover{box-shadow:0 20px 40px rgba(139,92,246,.4)}
-.dl-btn-whatsapp{background:linear-gradient(135deg,#25D366,#128C7E)}
-.dl-btn-whatsapp:hover{box-shadow:0 20px 40px rgba(37,211,102,.4)}
-.dl-btn-facebook{background:linear-gradient(135deg,#1877F2,#0C5FC4)}
-.dl-btn-facebook:hover{box-shadow:0 20px 40px rgba(24,119,242,.4)}
-
-.dl-btn-icon{font-size:1.5rem}
-.dl-btn-text{display:flex;flex-direction:column;align-items:flex-start;text-align:right;line-height:1.3}
-.dl-btn-text small{font-size:.7rem;font-weight:600;opacity:.85}
-.dl-btn-text strong{font-size:1rem}
-
-.phone-mockup{
-    width:280px;height:560px;background:#0f172a;border-radius:40px;
-    border:8px solid #1e293b;position:relative;margin:30px auto;
-    box-shadow:0 30px 80px rgba(139,92,246,.4),0 0 0 2px rgba(139,92,246,.2);
-    animation:phoneFloat 4s ease-in-out infinite;
-    overflow:hidden;
-}
-@keyframes phoneFloat{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-15px) rotate(2deg)}}
-.phone-screen{
-    width:100%;height:100%;background:linear-gradient(180deg,#1a1f36,#0f172a);
-    display:flex;flex-direction:column;align-items:center;justify-content:center;
-    padding:20px;position:relative;
-}
-.phone-notch{
-    position:absolute;top:0;left:50%;transform:translateX(-50%);
-    width:120px;height:24px;background:#0f172a;border-radius:0 0 16px 16px;z-index:2;
-}
-.phone-screen-logo{
-    width:100px;height:100px;border-radius:24px;
-    background:linear-gradient(135deg,#8b5cf6,#06b6d4);
-    display:flex;align-items:center;justify-content:center;
-    margin-bottom:20px;box-shadow:0 10px 30px rgba(139,92,246,.5);
-    overflow:hidden;padding:4px;
-}
-.phone-screen-logo img{width:100%;height:100%;object-fit:contain;border-radius:20px;background:#fff}
-.phone-screen-title{font-size:22px;font-weight:900;color:#fff;margin-bottom:8px}
-.phone-screen-sub{font-size:13px;color:var(--text-muted);text-align:center;line-height:1.6}
-.phone-screen-badge{
-    position:absolute;bottom:40px;background:linear-gradient(135deg,#10b981,#059669);
-    color:#fff;padding:8px 20px;border-radius:20px;font-size:12px;font-weight:900;
-    box-shadow:0 10px 20px rgba(16,185,129,.4);
-}
-
-.screenshots-section{padding:60px 20px 40px;position:relative;z-index:1;}
-.screenshots-title{
-    font-size:clamp(1.8rem,4vw,2.5rem);font-weight:900;text-align:center;margin-bottom:12px;
-    background:linear-gradient(90deg,#8b5cf6,#06b6d4);
+.hero h1{
+    font-size:clamp(2.4rem,6vw,4.1rem);font-weight:900;line-height:1.08;
+    background:linear-gradient(120deg,#fff 15%,var(--cyan) 55%,var(--emerald) 95%);
     -webkit-background-clip:text;background-clip:text;color:transparent;
+    margin-bottom:16px;
 }
-.screenshots-sub{
-    text-align:center;color:var(--text-muted);font-size:1rem;margin-bottom:40px;
-    max-width:500px;margin-left:auto;margin-right:auto;line-height:1.7;
-}
-.screenshots-slider{
-    display:flex;gap:20px;overflow-x:auto;padding:20px 10px 30px;
-    scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#8b5cf6 transparent;
-    max-width:100%;
-}
-.screenshots-slider::-webkit-scrollbar{height:8px}
-.screenshots-slider::-webkit-scrollbar-track{background:rgba(255,255,255,.05);border-radius:10px;}
-.screenshots-slider::-webkit-scrollbar-thumb{background:linear-gradient(90deg,#8b5cf6,#06b6d4);border-radius:10px;}
+.hero p{color:var(--muted);font-size:1.08rem;line-height:1.85;max-width:580px;margin-bottom:26px}
 
-.screenshot-item{
-    flex-shrink:0; width:260px; height:540px; background:#0f172a;
-    border-radius:36px; border:8px solid #1e293b; position:relative;
-    overflow:hidden; scroll-snap-align:center;
-    box-shadow:0 25px 60px rgba(0,0,0,.5),0 0 0 2px rgba(139,92,246,.2);
-    transition:transform .4s ease,box-shadow .4s ease;
+.actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:14px}
+.btn{
+    position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:12px;
+    padding:15px 24px;border-radius:16px;text-decoration:none;color:#fff;font-weight:900;
+    border:1px solid rgba(255,255,255,.12);transition:transform .22s ease,box-shadow .22s ease;
+    cursor:pointer;
 }
-.screenshot-item:hover{transform:translateY(-10px) scale(1.03);box-shadow:0 35px 80px rgba(139,92,246,.5),0 0 0 2px rgba(139,92,246,.5);}
-.screenshot-item::before{
-    content:''; position:absolute; top:0; left:50%; transform:translateX(-50%);
-    width:120px; height:24px; background:#0f172a; border-radius:0 0 16px 16px; z-index:3;
+.btn::after{
+    content:'';position:absolute;inset:0;transform:translateX(-120%) skewX(-18deg);
+    background:linear-gradient(90deg,transparent,rgba(255,255,255,.28),transparent);
+    transition:transform .65s ease;
 }
-.screenshot-item img{
-    width:100%;height:100%; object-fit:cover; object-position:top;
-    border-radius:28px; display:block;
+.btn:hover::after{transform:translateX(140%) skewX(-18deg)}
+.btn:hover{transform:translateY(-3px)}
+.btn-apk{background:linear-gradient(135deg,#059669,#10b981);box-shadow:0 14px 34px rgba(16,185,129,.35)}
+.btn-web{background:linear-gradient(135deg,#0284c7,#22d3ee);color:#04131c;box-shadow:0 14px 34px rgba(34,211,238,.28)}
+.btn-wa{background:linear-gradient(135deg,#128c7e,#25d366)}
+.btn-fb{background:linear-gradient(135deg,#0c5fc4,#1877f2)}
+.btn small{display:block;font-size:.72rem;opacity:.88;font-weight:700}
+.btn strong{font-size:1rem;line-height:1.15}
+
+.apk-meta{
+    display:flex;flex-wrap:wrap;gap:14px;color:#cbd5e1;font-size:.86rem;margin-top:8px;
 }
-.screenshot-placeholder{
-    width:100%;height:100%; display:flex; flex-direction:column;
-    align-items:center; justify-content:center;
-    background:linear-gradient(180deg,#1a1f36,#0f172a);
-    padding:20px; text-align:center; border-radius:28px;
+.apk-meta span{display:inline-flex;align-items:center;gap:6px}
+
+.device-stage{display:flex;justify-content:center;perspective:1100px}
+.phone{
+    width:275px;height:540px;border-radius:38px;padding:12px;
+    background:linear-gradient(160deg,#1e293b,#0b1219);
+    border:1px solid rgba(34,211,238,.35);
+    box-shadow:0 30px 80px rgba(0,0,0,.65),0 0 50px rgba(16,185,129,.18);
+    transform:rotateY(-8deg) rotateX(4deg);
+    transition:transform .45s ease;
+    position:relative;
 }
-.screenshot-placeholder i{font-size:60px; color:rgba(139,92,246,.3); margin-bottom:16px;}
-.screenshot-placeholder p{font-size:13px; color:var(--text-muted); line-height:1.6;}
-.screenshot-label{
-    position:absolute; bottom:20px; left:50%; transform:translateX(-50%);
-    background:rgba(139,92,246,.9); color:#fff; padding:6px 18px; border-radius:20px;
-    font-size:11.5px; font-weight:900; backdrop-filter:blur(10px);
-    white-space:nowrap; z-index:4;
+.device-stage:hover .phone{transform:rotateY(0deg) rotateX(0deg) translateY(-6px)}
+.phone-inner{
+    width:100%;height:100%;border-radius:28px;
+    background:linear-gradient(180deg,#0f222b,#070d12);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:14px;padding:20px;text-align:center;position:relative;overflow:hidden;
+}
+.phone-inner img{width:96px;height:96px;border-radius:24px;object-fit:contain;background:#fff;padding:4px}
+.pulse-ring{
+    position:absolute;width:190px;height:190px;border-radius:50%;
+    border:1px solid rgba(34,211,238,.28);animation:pulse 3s ease-out infinite;
+}
+@keyframes pulse{0%{transform:scale(.75);opacity:.8}100%{transform:scale(1.55);opacity:0}}
+.chip{
+    padding:6px 14px;border-radius:999px;font-size:.8rem;font-weight:900;
+    background:rgba(251,191,36,.15);color:var(--amber);border:1px solid rgba(251,191,36,.35);
 }
 
-.screenshot-dots{
-    display:flex; justify-content:center; gap:8px; margin-top:16px;
-}
-.screenshot-dots .dot{
-    width:8px; height:8px; border-radius:50%; background:rgba(255,255,255,.2); transition:all .3s; cursor:pointer;
-}
-.screenshot-dots .dot.active{
-    background:linear-gradient(135deg,#8b5cf6,#06b6d4); width:24px; border-radius:10px;
-}
+.section-head{text-align:center;margin-bottom:24px}
+.section-head h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:900}
+.section-head p{color:var(--muted);margin-top:6px}
 
-.footer{
-    text-align:center; padding:40px 20px; color:var(--text-muted);
-    font-size:.85rem; border-top:1px solid var(--glass-border);
-    position:relative; z-index:1;
+.slider{
+    display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;
+    padding:10px 4px 20px;scrollbar-width:thin;scrollbar-color:var(--cyan) transparent;
 }
-.footer a{color:#a78bfa; text-decoration:none; font-weight:700;}
-.footer-social{display:flex; justify-content:center; gap:16px; margin-bottom:20px;}
-.footer-social a{
-    width:48px; height:48px; border-radius:14px; background:var(--bg-card);
-    border:1px solid var(--glass-border); display:flex; align-items:center; justify-content:center;
-    font-size:20px; color:var(--text-soft); transition:all .3s;
+.shot{
+    flex:0 0 250px;height:500px;border-radius:32px;padding:8px;
+    background:#0d1721;border:1px solid var(--border);scroll-snap-align:center;
+    position:relative;overflow:hidden;
 }
-.footer-social a:hover{transform:translateY(-4px); color:#fff; border-color:var(--primary);}
-.footer-social a.wa:hover{background:#25D366; border-color:#25D366;}
-.footer-social a.fb:hover{background:#1877F2; border-color:#1877F2;}
-.footer-social a.app:hover{background:var(--primary); border-color:var(--primary);}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:24px;display:block}
+.shot-label{
+    position:absolute;bottom:18px;left:50%;transform:translateX(-50%);
+    background:rgba(6,11,16,.88);border:1px solid rgba(34,211,238,.4);
+    color:#fff;padding:5px 14px;border-radius:999px;font-size:.78rem;font-weight:800;white-space:nowrap;
+}
+.shot-fallback{
+    width:100%;height:100%;border-radius:24px;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;gap:10px;color:var(--muted);background:#091118;
+}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:10px}
+.dot{
+    width:9px;height:9px;border:none;border-radius:999px;cursor:pointer;
+    background:rgba(255,255,255,.22);transition:all .25s ease;
+}
+.dot.active{width:26px;background:linear-gradient(90deg,var(--emerald),var(--cyan))}
 
-.loader-overlay{
-    position:fixed; inset:0; background:#090d16; z-index:9999;
-    display:flex; flex-direction:column; align-items:center; justify-content:center;
-    transition:opacity .5s,visibility .5s;
+footer{
+    margin-top:54px;padding:28px 12px;border-top:1px solid var(--border);
+    text-align:center;color:var(--muted);font-size:.9rem;
 }
-.loader-overlay.hide{opacity:0; visibility:hidden;}
-.loader-logo{
-    width:100px; height:100px; border-radius:24px; background:linear-gradient(135deg,#8b5cf6,#06b6d4);
-    display:flex; align-items:center; justify-content:center; margin-bottom:20px;
-    animation:loaderPulse 1.5s ease-in-out infinite; overflow:hidden; padding:4px;
+.socials{display:flex;justify-content:center;gap:12px;margin-bottom:14px}
+.socials a{
+    width:44px;height:44px;border-radius:14px;display:inline-flex;align-items:center;justify-content:center;
+    background:var(--surface);border:1px solid var(--border);color:#fff;text-decoration:none;font-size:1.15rem;
 }
-.loader-logo img{width:100%; height:100%; object-fit:contain; border-radius:20px; background:#fff;}
-@keyframes loaderPulse{0%,100%{transform:scale(1); box-shadow:0 0 40px rgba(139,92,246,.6)}50%{transform:scale(1.1); box-shadow:0 0 80px rgba(139,92,246,.9)}}
-.loader-text{color:#a78bfa; font-weight:900; font-size:1.1rem;}
 
 .toast{
-    position:fixed; bottom:30px; left:50%; transform:translateX(-50%) translateY(150px);
-    background:linear-gradient(135deg,rgba(30,41,59,.98),rgba(15,23,42,.98));
-    border:1px solid var(--glass-border); border-radius:16px; padding:14px 22px;
-    color:#fff; font-weight:700; font-size:13.5px; box-shadow:0 20px 40px rgba(0,0,0,.6);
-    z-index:99999; opacity:0; transition:all .35s; display:flex; align-items:center;
-    gap:12px; max-width:90vw;
+    position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(120px);
+    background:#0c1822;border:1px solid var(--cyan);color:#fff;padding:12px 20px;
+    border-radius:14px;font-weight:700;font-size:.9rem;opacity:0;transition:all .3s ease;z-index:999;
 }
-.toast.show{transform:translateX(-50%) translateY(0); opacity:1;}
-.toast.success{border-color:var(--success);}
-.toast.error{border-color:var(--danger);}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 
-@media(max-width:600px){
-    .hero{padding:20px 15px; min-height:80vh;}
-    .dl-btn{min-width:160px; padding:14px 20px; font-size:.95rem;}
-    .phone-mockup{width:230px; height:460px;}
-    .screenshot-item{width:220px; height:460px; border-width:6px;}
-    .screenshots-section{padding:40px 15px 30px;}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .65s ease,transform .65s ease}
+.reveal.show{opacity:1;transform:translateY(0)}
+
+@media (max-width:900px){
+    .hero{grid-template-columns:1fr;text-align:center}
+    .hero p,.apk-meta{margin-inline:auto;justify-content:center}
+    .actions{justify-content:center}
+    .phone{transform:none;width:240px;height:470px}
 }
-
-.reveal{opacity:0; transform:translateY(40px); transition:all .8s cubic-bezier(.16,1,.3,1);}
-.reveal.show{opacity:1; transform:translateY(0);}
 </style>
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "TEER",
-  "alternateName": ["تطبيق TEER", "تحميل TEER", "ماركت TEER", "صفحة تحميل TEER"],
   "operatingSystem": ["Android", "Web"],
   "applicationCategory": "LifestyleApplication",
-  "description": "تطبيق TEER وماركت TEER، صفحة تحميل TEER لأسرع توصيل في منطقتك.",
+  "description": "تحميل مباشر لتطبيق TEER وماركت TEER لأسرع توصيل.",
   "url": "https://11xo.github.io/DOWNLOAD-TEER/",
   "image": "https://11xo.github.io/DOWNLOAD-TEER/logo.png"
 }
 </script>
 </head>
-<body data-app="TEER" data-keywords="تطبيق TEER, تحميل TEER, ماركت TEER, صفحة تحميل TEER, TEER">
+<body>
+<div class="grid-bg"></div>
 
-<div class="loader-overlay" id="loaderOverlay">
-    <div class="loader-logo">
-        <img src="logo.png" alt="TEER - تطبيق TEER">
-    </div>
-    <div class="loader-text">جاري التحميل...</div>
-</div>
-
-<div class="bg-particles" id="particles"></div>
-
-<div class="main-container">
+<div class="wrap">
+    <header class="topbar">
+        <a class="brand" href="./">
+            <img src="logo.png" alt="شعار TEER">
+            <span>TEER</span>
+        </a>
+        <div class="shield-badge">
+            <i class="fas fa-shield-halved"></i>
+            <span>تحميل مباشر وآمن</span>
+        </div>
+    </header>
 
     <section class="hero">
-        <div class="logo-wrap reveal">
-            <img src="logo.png" alt="تحميل TEER - تطبيق TEER وماركت TEER">
+        <div class="reveal">
+            <div class="pill"><i class="fas fa-bolt"></i> ماركت وتوصيل فوري</div>
+            <h1>حمّل TEER مباشرة وابدأ في ثوانٍ</h1>
+            <p>
+                صفحة التحميل الرسمية لتطبيق <strong>TEER</strong>. اضغط على زر الأندرويد لبدء تنزيل ملف <code>TEER.apk</code> مباشرة أو افتح نسخة الويب للآيفون والمتصفح.
+            </p>
+
+            <div class="actions">
+                <a id="btnAndroid" href="TEER.apk" download="TEER.apk" class="btn btn-apk">
+                    <i class="fab fa-android fa-lg"></i>
+                    <span>
+                        <small>تنزيل APK مباشر</small>
+                        <strong>تحميل للأندرويد</strong>
+                    </span>
+                </a>
+
+                <a id="btnOpen" href="https://family-4ff2a.web.app/" target="_blank" rel="noopener noreferrer" class="btn btn-web">
+                    <i class="fas fa-arrow-up-right-from-square"></i>
+                    <span>
+                        <small>الآيفون والمتصفح</small>
+                        <strong>فتح التطبيق</strong>
+                    </span>
+                </a>
+            </div>
+
+            <div class="actions">
+                <a id="btnWhatsapp" href="https://wa.me/201115699940" target="_blank" rel="noopener noreferrer" class="btn btn-wa">
+                    <i class="fab fa-whatsapp fa-lg"></i>
+                    <span><small>الدعم الفني</small><strong>واتساب</strong></span>
+                </a>
+                <a id="btnFacebook" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-fb" style="display:none">
+                    <i class="fab fa-facebook-f fa-lg"></i>
+                    <span><small>تابعنا</small><strong>فيسبوك</strong></span>
+                </a>
+            </div>
+
+            <div class="apk-meta">
+                <span><i class="fas fa-file-shield"></i> ملف: <strong id="apkName">TEER.apk</strong></span>
+                <span><i class="fas fa-code-branch"></i> الإصدار: <strong id="apkVersion">أحدث إصدار</strong></span>
+                <span><i class="fas fa-weight-hanging"></i> الحجم: <strong id="apkSize">مباشر</strong></span>
+            </div>
         </div>
-        <h1 class="hero-title reveal">TEER</h1>
-        <p class="hero-subtitle reveal">
-            أسرع خدمة توصيل وماركت TEER في منطقتك — صفحة تحميل TEER، وكل ما يخص TEER. حمّل تطبيق TEER الآن واستمتع بتجربة فريدة، سريعة، وآمنة.
-        </p>
 
-        <div class="download-buttons reveal">
-            <a href="TEER.apk" download="TEER.apk" class="dl-btn dl-btn-android" id="btnAndroid">
-                <i class="fab fa-android dl-btn-icon"></i>
-                <div class="dl-btn-text">
-                    <small>حمّل الآن</small>
-                    <strong>تطبيق الأندرويد</strong>
+        <div class="device-stage reveal">
+            <div class="phone">
+                <div class="phone-inner">
+                    <div class="pulse-ring"></div>
+                    <img src="logo.png" alt="تطبيق TEER">
+                    <strong style="font-size:1.35rem">TEER</strong>
+                    <span style="color:var(--muted);font-size:.9rem">توصيل • ماركت • نقاط</span>
+                    <span class="chip"><i class="fas fa-check"></i> جاهز للتثبيت</span>
                 </div>
-            </a>
-
-            <a href="https://11xo.github.io/TEER/" target="_blank" class="dl-btn dl-btn-open" id="btnOpen">
-                <i class="fas fa-external-link-alt dl-btn-icon"></i>
-                <div class="dl-btn-text">
-                    <small> افتح مباشر ( الايفون)</small>
-                    <strong>افتح التطبيق</strong>
-                </div>
-            </a>
-        </div>
-
-        <div class="download-buttons reveal">
-            <a href="https://wa.me/201115699940" id="btnWhatsapp" target="_blank" class="dl-btn dl-btn-whatsapp">
-                <i class="fab fa-whatsapp dl-btn-icon"></i>
-                <div class="dl-btn-text">
-                    <small>تواصل معنا</small>
-                    <strong>واتساب</strong>
-                </div>
-            </a>
-            <a href="#" id="btnFacebook" target="_blank" class="dl-btn dl-btn-facebook" style="display:none">
-                <i class="fab fa-facebook-f dl-btn-icon"></i>
-                <div class="dl-btn-text">
-                    <small>تابعنا</small>
-                    <strong>فيسبوك</strong>
-                </div>
-            </a>
-        </div>
-
-        <div class="phone-mockup reveal">
-            <div class="phone-notch"></div>
-            <div class="phone-screen">
-                <div class="phone-screen-logo">
-                    <img src="logo.png" alt="تطبيق TEER - ماركت TEER">
-                </div>
-                <div class="phone-screen-title">TEER</div>
-                <div class="phone-screen-sub">أسرع توصيل في منطقتك • ماركت TEER</div>
-                <div class="phone-screen-badge">📦TEER🛺 </div>
             </div>
         </div>
     </section>
 
-    <section class="screenshots-section">
-        <h2 class="screenshots-title reveal">لقطات من داخل التطبيق</h2>
-        <p class="screenshots-sub reveal">شوف شكل تطبيق TEER وماركت TEER من جوه — تجربة سهلة وسريعة</p>
-
-        <div class="screenshots-slider reveal" id="screenshotsSlider"></div>
-        <div class="screenshot-dots" id="screenshotDots"></div>
+    <section class="reveal">
+        <div class="section-head">
+            <h2>لقطات من داخل TEER</h2>
+            <p>نظرة سريعة على الواجهة والماركت ونظام المكافآت</p>
+        </div>
+        <div id="screenshotsSlider" class="slider"></div>
+        <div id="screenshotDots" class="dots"></div>
     </section>
-
 </div>
 
-<footer class="footer">
-    <div class="footer-social">
-        <a href="https://wa.me/201115699940" class="wa" id="footWhatsapp" target="_blank" title="واتساب"><i class="fab fa-whatsapp"></i></a>
-        <a href="#" id="footFacebook" class="fb" target="_blank" title="فيسبوك" style="display:none"><i class="fab fa-facebook-f"></i></a>
-        <a href="https://11xo.github.io/TEER/" class="app" target="_blank" title="افتح التطبيق"><i class="fas fa-mobile-alt"></i></a>
+<footer>
+    <div class="socials">
+        <a id="footWhatsapp" href="https://wa.me/201115699940" target="_blank" rel="noopener noreferrer" aria-label="واتساب"><i class="fab fa-whatsapp"></i></a>
+        <a id="footFacebook" href="#" target="_blank" rel="noopener noreferrer" aria-label="فيسبوك" style="display:none"><i class="fab fa-facebook-f"></i></a>
+        <a id="footOpen" href="https://family-4ff2a.web.app/" target="_blank" rel="noopener noreferrer" aria-label="فتح التطبيق"><i class="fas fa-mobile-alt"></i></a>
     </div>
-    <div>© <span id="year"></span> TEER — كل الحقوق محفوظة</div>
+    <div>© <span id="year"></span> TEER — جميع الحقوق محفوظة</div>
 </footer>
 
-<div class="toast" id="toast"><i class="fas fa-info-circle"></i><span id="toastMessage">رسالة</span></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js" defer></script>
-<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-database-compat.js" defer></script>
-
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-database-compat.js"></script>
 <script>
-const TEER_SEO_INFO = {
-    brand: 'TEER',
-    pageTitle: 'صفحة تحميل TEER',
-    searchTerms: [
-        'تطبيق TEER', 'تحميل TEER', 'TEER',
-        'ماركت TEER', 'صفحة تحميل TEER'
-    ]
-};
-
-function $id(id){ return document.getElementById(id); }
-
-let toastTimer;
-function showToast(msg, type='info'){
-    const t = $id('toast');
-    if(!t) return;
-    $id('toastMessage').innerText = msg;
-    t.className = 'toast show ' + type;
-    const i = t.querySelector('i');
-    i.className = type==='success' ? 'fas fa-check-circle'
-                : type==='error' ? 'fas fa-times-circle'
-                : 'fas fa-info-circle';
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(()=>t.classList.remove('show'), 3500);
-}
+const $ = (id) => document.getElementById(id);
 
 const SCREENSHOTS = [
-    { url: '1.png', label: 'الصفحة الرئيسية - تطبيق TEER' },
-    { url: '2.png', label: 'السوبر ماركت - ماركت TEER' },
-    { url: '3.png', label: 'المكافآت - TEER' }
+    { url: '1.png', label: 'الصفحة الرئيسية - TEER' },
+    { url: '2.png', label: 'السوبر ماركت - TEER' },
+    { url: '3.png', label: 'المكافآت والنقاط - TEER' }
 ];
 
-function handleImgError(img){
-    img.parentElement.innerHTML = '<div class="screenshot-placeholder"><i class="fas fa-exclamation-triangle"></i><p>الصورة مش محملة</p></div>';
+let toastTimer;
+function showToast(msg){
+    const el = $('toast');
+    if(!el) return;
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('show'), 3200);
 }
 
-function renderScreenshots(screenshots){
-    const slider = $id('screenshotsSlider');
-    const dots = $id('screenshotDots');
+function safeUrl(raw, { allowRelative = false } = {}){
+    const val = (raw || '').trim();
+    if(!val) return null;
+    if(allowRelative && !/^[a-zA-Z][a-zA-Z\d+\-.]*:/.test(val) && !val.startsWith('//')){
+        return val;
+    }
+    try {
+        const u = new URL(val, location.origin);
+        return u.protocol === 'https:' ? u.href : null;
+    } catch {
+        return null;
+    }
+}
+
+function renderScreenshots(){
+    const slider = $('screenshotsSlider');
+    const dots = $('screenshotDots');
     if(!slider || !dots) return;
 
-    if(screenshots.length === 0){
-        slider.innerHTML = '<div class="screenshot-placeholder"><i class="fas fa-images"></i><p>مفيش صور بعد</p></div>';
-        dots.innerHTML = '';
-        return;
-    }
+    slider.textContent = '';
+    dots.textContent = '';
 
-    let html = '';
-    screenshots.forEach((s, i) => {
-        html += `
-            <div class="screenshot-item">
-                <img src="${s.url}" alt="${s.label || 'لقطة ' + (i+1)}" loading="lazy"
-                     onerror="handleImgError(this)">
-                ${s.label ? `<div class="screenshot-label">${s.label}</div>` : ''}
-            </div>
-        `;
-    });
-    slider.innerHTML = html;
-
-    let dotsHtml = '';
-    screenshots.forEach((s, i) => {
-        dotsHtml += `<span class="dot ${i===0?'active':''}" onclick="scrollToScreenshot(${i})"></span>`;
-    });
-    dots.innerHTML = dotsHtml;
-
-    if(!slider.dataset.listenerAttached){
-        slider.dataset.listenerAttached = '1';
-        slider.addEventListener('scroll', () => {
-            const scrollLeft = slider.scrollLeft;
-            const itemWidth = slider.querySelector('.screenshot-item')?.offsetWidth || 260;
-            const gap = 20;
-            const index = Math.round(scrollLeft / (itemWidth + gap));
-            document.querySelectorAll('.screenshot-dots .dot').forEach((d, i) => {
-                d.classList.toggle('active', i === index);
-            });
+    const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if(!entry.isIntersecting) return;
+            const idx = Number(entry.target.dataset.index);
+            dots.querySelectorAll('.dot').forEach((d, i) => d.classList.toggle('active', i === idx));
         });
-    }
-}
+    }, { root: slider, threshold: 0.6 });
 
-function scrollToScreenshot(index){
-    const slider = $id('screenshotsSlider');
-    if(!slider) return;
-    const items = slider.querySelectorAll('.screenshot-item');
-    if(items[index]){
-        slider.scrollTo({
-            left: items[index].offsetLeft - slider.offsetWidth/2 + items[index].offsetWidth/2,
-            behavior: 'smooth'
+    SCREENSHOTS.forEach((s, i) => {
+        const card = document.createElement('div');
+        card.className = 'shot';
+        card.dataset.index = String(i);
+
+        const img = document.createElement('img');
+        img.src = s.url;
+        img.alt = s.label;
+        img.loading = 'lazy';
+        img.addEventListener('error', () => {
+            img.remove();
+            const fb = document.createElement('div');
+            fb.className = 'shot-fallback';
+            fb.innerHTML = '<i class="fas fa-image fa-2x"></i><span>تعذر تحميل الصورة</span>';
+            card.prepend(fb);
         });
-    }
+        card.appendChild(img);
+
+        if(s.label){
+            const lbl = document.createElement('div');
+            lbl.className = 'shot-label';
+            lbl.textContent = s.label;
+            card.appendChild(lbl);
+        }
+
+        slider.appendChild(card);
+        io.observe(card);
+
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'dot' + (i === 0 ? ' active' : '');
+        dot.setAttribute('aria-label', `الانتقال إلى اللقطة ${i + 1}`);
+        dot.addEventListener('click', () => {
+            card.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        });
+        dots.appendChild(dot);
+    });
 }
 
-function initParticles(){
-    const container = $id('particles');
-    if(!container) return;
-    const count = 20;
-    for(let i = 0; i < count; i++){
-        const p = document.createElement('div');
-        p.className = 'particle';
-        const size = Math.random() * 80 + 20;
-        const left = Math.random() * 100;
-        const duration = Math.random() * 15 + 15;
-        const delay = Math.random() * 15;
-        p.style.width = size + 'px';
-        p.style.height = size + 'px';
-        p.style.left = left + '%';
-        p.style.animationDuration = duration + 's';
-        p.style.animationDelay = delay + 's';
-        p.style.opacity = Math.random() * 0.4 + 0.1;
-        container.appendChild(p);
-    }
-}
+function applyDownloadSettings(v){
+    v = v || {};
 
-function initReveal(){
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if(entry.isIntersecting){
-                entry.target.classList.add('show');
-                observer.unobserve(entry.target);
+    const btnAndroid = $('btnAndroid');
+    if(btnAndroid){
+        if(v.showAndroid === false){
+            btnAndroid.style.display = 'none';
+        } else {
+            btnAndroid.style.display = 'inline-flex';
+            const apkUrl = safeUrl(v.androidUrl, { allowRelative: true }) || 'TEER.apk';
+            btnAndroid.href = apkUrl;
+            const isLocal = !/^https?:/i.test(apkUrl) || apkUrl.startsWith(location.origin);
+            if(isLocal){
+                btnAndroid.setAttribute('download', 'TEER.apk');
+            } else {
+                btnAndroid.removeAttribute('download');
             }
-        });
-    }, { threshold: 0.15 });
-    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+            if($('apkName')) $('apkName').textContent = isLocal ? 'TEER.apk' : 'رابط مباشر';
+        }
+    }
+
+    if($('apkVersion') && v.apkVersion) $('apkVersion').textContent = String(v.apkVersion).slice(0, 24);
+    if($('apkSize') && v.apkSize) $('apkSize').textContent = String(v.apkSize).slice(0, 24);
+
+    const openUrl = safeUrl(v.openAppUrl) || 'https://family-4ff2a.web.app/';
+    const btnOpen = $('btnOpen');
+    if(btnOpen){
+        btnOpen.style.display = v.showOpenApp === false ? 'none' : 'inline-flex';
+        btnOpen.href = openUrl;
+    }
+    const footOpen = $('footOpen');
+    if(footOpen) footOpen.href = openUrl;
+
+    const waDigits = String(v.whatsappNumber || '201115699940').replace(/\D/g, '');
+    const showWa = v.showWhatsapp !== false && waDigits.length >= 8;
+    ['btnWhatsapp', 'footWhatsapp'].forEach((id) => {
+        const el = $(id);
+        if(!el) return;
+        el.style.display = showWa ? 'inline-flex' : 'none';
+        if(showWa) el.href = 'https://wa.me/' + waDigits;
+    });
+
+    const fbUrl = safeUrl(v.facebookUrl);
+    const showFb = v.showFacebook !== false && Boolean(fbUrl);
+    ['btnFacebook', 'footFacebook'].forEach((id) => {
+        const el = $(id);
+        if(!el) return;
+        el.style.display = showFb ? 'inline-flex' : 'none';
+        if(showFb) el.href = fbUrl;
+    });
 }
 
 const firebaseConfig = {
@@ -498,94 +460,40 @@ const firebaseConfig = {
     databaseURL: "https://family-4ff2a-default-rtdb.firebaseio.com",
     projectId: "family-4ff2a"
 };
-let db = null;
-
-function applyDownloadSettings(v){
-    v = v || {};
-
-    /* ---------- زر الأندرويد ---------- */
-    const btnAndroid = $id('btnAndroid');
-    if(btnAndroid){
-        if(v.showAndroid === false){
-            btnAndroid.style.display = 'none';
-        } else {
-            btnAndroid.style.display = 'flex';
-            const apkFile = (v.androidUrl && v.androidUrl.trim()) ? v.androidUrl.trim() : 'TEER.apk';
-            btnAndroid.href = apkFile;
-            btnAndroid.setAttribute('download', 'TEER.apk');
-        }
-    }
-
-    /* ---------- زر فتح التطبيق ---------- */
-    const btnOpen = $id('btnOpen');
-    if(btnOpen) btnOpen.style.display = (v.showOpenApp === false) ? 'none' : 'flex';
-
-    /* ---------- واتساب ---------- */
-    const waNum = (v.whatsappNumber || '201115699940').replace(/\D/g,'');
-    const btnWa = $id('btnWhatsapp');
-    if(btnWa){
-        if(v.showWhatsapp === false){ btnWa.style.display = 'none'; }
-        else { btnWa.style.display = 'flex'; btnWa.href = 'https://wa.me/' + waNum; }
-    }
-    const footWa = $id('footWhatsapp');
-    if(footWa){
-        if(v.showWhatsapp === false){ footWa.style.display = 'none'; }
-        else footWa.href = 'https://wa.me/' + waNum;
-    }
-
-    /* ---------- فيسبوك ---------- */
-    const fbUrl = (v.facebookUrl || '').trim();
-    const isFbValid = /^https?:\/\//i.test(fbUrl);
-    const btnFb = $id('btnFacebook');
-    if(btnFb){
-        if(v.showFacebook === false || !isFbValid){
-            btnFb.style.display = 'none';
-        } else {
-            btnFb.style.display = 'flex';
-            btnFb.href = fbUrl;
-        }
-    }
-    const footFb = $id('footFacebook');
-    if(footFb){
-        if(v.showFacebook === false || !isFbValid){ footFb.style.display = 'none'; }
-        else footFb.href = fbUrl;
-    }
-}
 
 function initFirebase(){
     try {
-        firebase.initializeApp(firebaseConfig);
-        db = firebase.database();
-        db.ref('settings/download_page').on('value', snap=>{
+        if(typeof firebase === 'undefined') return;
+        if(!firebase.apps.length) firebase.initializeApp(firebaseConfig);
+        firebase.database().ref('settings/download_page').on('value', (snap) => {
             applyDownloadSettings(snap.val());
-        }, ()=>{ /* لو فشل، يفضل الافتراضي */ });
-    } catch(e){
-        console.warn('Firebase init failed, using defaults', e);
-    }
+        }, () => {});
+    } catch {}
 }
 
-function init(){
-    $id('year').innerText = new Date().getFullYear();
-    initParticles();
-    initReveal();
-    renderScreenshots(SCREENSHOTS);
-
-    if(typeof firebase !== 'undefined'){
-        initFirebase();
-    } else {
-        window.addEventListener('load', ()=>{
-            if(typeof firebase !== 'undefined') initFirebase();
+function initReveal(){
+    const obs = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+            if(e.isIntersecting){
+                e.target.classList.add('show');
+                obs.unobserve(e.target);
+            }
         });
-    }
-
-    setTimeout(()=> $id('loaderOverlay').classList.add('hide'), 900);
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach((el) => obs.observe(el));
 }
 
-if(document.readyState === 'loading'){
-    document.addEventListener('DOMContentLoaded', init);
-} else {
-    init();
-}
+document.addEventListener('DOMContentLoaded', () => {
+    $('year').textContent = String(new Date().getFullYear());
+    renderScreenshots();
+    initReveal();
+    applyDownloadSettings();
+    initFirebase();
+
+    $('btnAndroid')?.addEventListener('click', () => {
+        showToast('بدأ تنزيل ملف TEER.apk مباشرة...');
+    });
+});
 </script>
 </body>
 </html>
